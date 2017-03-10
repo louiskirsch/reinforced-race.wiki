@@ -28,7 +28,8 @@ struct {
   bool disqualified;
   bool finished;
   int velocity; // float encoded as realVelocity * 2^16
-  byte image_data[width*height]; /* each pixel is one byte grayscale in the shape [height, width]
+  byte image_data[width*height]; /* each pixel is one byte grayscale
+                                    in the shape [height, width]
                                     encoded C-Style (last axis running fastest) */
 }
 ```
