@@ -34,7 +34,7 @@ struct {
 }
 ```
 
-This request should only be dealt with as soon as the car is in a valid state, i.e. it has been positioned by a human and is ready to go or has driven back to its previous position after it reported `disqualified = true` in the previous request.
+This request should only be dealt with as soon as the car is in a valid state, i.e. it has been positioned by a human and is ready to go or has driven back to its previous position and therefore reports `disqualified = true` in this request.
 
 ### Write action
 
